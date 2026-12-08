@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Data/Models
+data/**/*
+!data/README.md
+models/**/*
+!models/model_v1/model_card.json
+
+# Notebooks/Outputs
+*.ipynb_checkpoints/
+outputs/
+
+# ONNX
+*.onnx
+
+# OS/Editor
+.DS_Store
+.vscode/

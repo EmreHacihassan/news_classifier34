@@ -1,0 +1,4 @@
+﻿max_len: 384
+confidence_threshold: 0.65
+margin_threshold: 0.15
+enable_sliding_window: true

@@ -1,0 +1,10 @@
+﻿seed: 42
+max_len: 384
+batch_size: 16
+eval_batch_size: 32
+epochs: 5
+learning_rate: 2e-5
+weight_decay: 0.01
+warmup_ratio: 0.06
+use_fp16: true
+class_weights: null  # otomatik hesapla veya [1.0, 1.0, 1.0] gibi ver
